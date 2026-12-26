@@ -1,0 +1,305 @@
+{
+  "users": [
+    {
+      "id": "usr_maya",
+      "email": "maya@twiggy.app",
+      "name": "Maya Rao",
+      "city": "Bengaluru",
+      "dietaryPreferences": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "peanuts"
+      ],
+      "maxBudget": 300,
+      "preferredSpice": "spicy",
+      "addresses": [
+        {
+          "id": "addr_usr_maya_1",
+          "label": "Home",
+          "line1": "42, 12th Main Road, HAL 2nd Stage",
+          "area": "Indiranagar",
+          "city": "Bengaluru",
+          "pincode": "560038",
+          "isDefault": true
+        },
+        {
+          "id": "addr_usr_maya_2",
+          "label": "Work",
+          "line1": "Tower B, 6th Floor, Tech Park",
+          "area": "Indiranagar",
+          "city": "Bengaluru",
+          "pincode": "560038",
+          "isDefault": false
+        }
+      ],
+      "passwordHash": null,
+      "tokenHash": "7fec9b278cb3279a7245555439cd39dbfd898ad155d2526ef667a124d17ce1a9",
+      "tokenPrefix": "twg_mcp_HXsT",
+      "tokenLast4": "FCSk",
+      "createdAt": "2026-12-26T17:31:52.830Z",
+      "paymentMethods": [
+        {
+          "id": "pm_usr_maya_upi",
+          "type": "UPI",
+          "label": "Primary UPI",
+          "upiId": "mayarao@okhdfcbank",
+          "isDefault": true,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_maya_card",
+          "type": "CARD",
+          "label": "Personal Visa",
+          "cardBrand": "Visa",
+          "cardLast4": "4242",
+          "cardExpiry": "08/28",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_maya_cod",
+          "type": "COD",
+          "label": "Cash on Delivery",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_arjun",
+      "email": "arjun@twiggy.app",
+      "name": "Arjun Kulkarni",
+      "city": "Mumbai",
+      "dietaryPreferences": [],
+      "allergens": [
+        "shellfish"
+      ],
+      "maxBudget": 450,
+      "preferredSpice": "extra-spicy",
+      "addresses": [
+        {
+          "id": "addr_usr_arjun_1",
+          "label": "Home",
+          "line1": "18 Sea Breeze Apartments, Pali Hill",
+          "area": "Bandra West",
+          "city": "Mumbai",
+          "pincode": "400050",
+          "isDefault": true
+        },
+        {
+          "id": "addr_usr_arjun_2",
+          "label": "Work",
+          "line1": "Tower B, 6th Floor, Tech Park",
+          "area": "Bandra West",
+          "city": "Mumbai",
+          "pincode": "400050",
+          "isDefault": false
+        }
+      ],
+      "passwordHash": null,
+      "tokenHash": "3c5c08bc594de68e9949786e27fe736c0c4d2d0a1b73bfddc3f68819f9bdd076",
+      "tokenPrefix": "twg_mcp_-btk",
+      "tokenLast4": "Oizk",
+      "createdAt": "2026-12-26T17:31:52.830Z",
+      "paymentMethods": [
+        {
+          "id": "pm_usr_arjun_upi",
+          "type": "UPI",
+          "label": "Primary UPI",
+          "upiId": "arjunkulkarn@okhdfcbank",
+          "isDefault": true,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_arjun_card",
+          "type": "CARD",
+          "label": "Personal Visa",
+          "cardBrand": "Visa",
+          "cardLast4": "8810",
+          "cardExpiry": "08/28",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_arjun_cod",
+          "type": "COD",
+          "label": "Cash on Delivery",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_ananya",
+      "email": "ananya@twiggy.app",
+      "name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "dietaryPreferences": [
+        "vegan"
+      ],
+      "allergens": [
+        "dairy",
+        "tree-nuts"
+      ],
+      "maxBudget": 350,
+      "preferredSpice": "medium",
+      "addresses": [
+        {
+          "id": "addr_usr_ananya_1",
+          "label": "Home",
+          "line1": "Plot 114, Road No. 36",
+          "area": "Jubilee Hills",
+          "city": "Hyderabad",
+          "pincode": "500033",
+          "isDefault": true
+        },
+        {
+          "id": "addr_usr_ananya_2",
+          "label": "Work",
+          "line1": "Tower B, 6th Floor, Tech Park",
+          "area": "Jubilee Hills",
+          "city": "Hyderabad",
+          "pincode": "500033",
+          "isDefault": false
+        }
+      ],
+      "passwordHash": null,
+      "tokenHash": "afc5cb82f55a47c5b8aad7e3dd5bbc1402077088d764add3a63f96d12a0300ab",
+      "tokenPrefix": "twg_mcp_fxlH",
+      "tokenLast4": "Jx2E",
+      "createdAt": "2026-12-26T17:31:52.830Z",
+      "paymentMethods": [
+        {
+          "id": "pm_usr_ananya_upi",
+          "type": "UPI",
+          "label": "Primary UPI",
+          "upiId": "ananyareddy@okhdfcbank",
+          "isDefault": true,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_ananya_card",
+          "type": "CARD",
+          "label": "Personal Visa",
+          "cardBrand": "Visa",
+          "cardLast4": "1094",
+          "cardExpiry": "08/28",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        },
+        {
+          "id": "pm_usr_ananya_cod",
+          "type": "COD",
+          "label": "Cash on Delivery",
+          "isDefault": false,
+          "createdAt": "2026-12-26T17:54:06.101Z"
+        }
+      ]
+    }
+  ],
+  "carts": {
+    "usr_maya": {
+      "restaurantId": null,
+      "items": [],
+      "couponCode": null,
+      "updatedAt": "2026-12-26T17:31:55.591Z"
+    }
+  },
+  "orders": [
+    {
+      "id": "TWG-8421",
+      "userId": "usr_maya",
+      "restaurantId": "res_blr_3",
+      "restaurantName": "MTR Heritage Tiffin",
+      "city": "Bengaluru",
+      "address": {
+        "id": "addr_maya_1",
+        "label": "Home",
+        "line1": "42, 12th Main Road, HAL 2nd Stage",
+        "area": "Indiranagar",
+        "city": "Bengaluru",
+        "pincode": "560038",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "dishId": "dish_blr_301",
+          "restaurantId": "res_blr_3",
+          "restaurantName": "MTR Heritage Tiffin",
+          "name": "Fiery Karam Podi Masala Dosa",
+          "price": 185,
+          "quantity": 1,
+          "isVeg": true,
+          "spiceLevel": "spicy",
+          "allergens": [],
+          "safety": {
+            "dishId": "dish_blr_301",
+            "dishName": "Fiery Karam Podi Masala Dosa",
+            "safe": true,
+            "allergenConflicts": [],
+            "dietaryConflicts": [],
+            "warnings": [],
+            "reasons": [
+              "Vegetarian compatible",
+              "Free from declared allergens (peanuts)"
+            ]
+          }
+        }
+      ],
+      "subtotal": 185,
+      "deliveryFee": 35,
+      "taxes": 9,
+      "discount": 0,
+      "total": 229,
+      "couponCode": null,
+      "paymentMethod": "UPI",
+      "status": "delivered",
+      "estimatedDeliveryMinutes": 19,
+      "deliveryPartner": {
+        "name": "Karthik M.",
+        "vehicle": "EV Scooter · KA-03-EV-4120",
+        "phoneMasked": "+91 ••••• 3812"
+      },
+      "autoSimulate": false,
+      "safetyAudit": {
+        "dietaryPreferences": [
+          "vegetarian"
+        ],
+        "declaredAllergens": [
+          "peanuts"
+        ],
+        "verifiedSafe": true,
+        "warningsAcknowledged": []
+      },
+      "timeline": [
+        {
+          "status": "confirmed",
+          "label": "Order confirmed",
+          "timestamp": "2026-12-26T15:56:52.830Z",
+          "note": "Accepted by MTR Heritage Tiffin · Peanut-free note sent."
+        },
+        {
+          "status": "preparing",
+          "label": "Preparing in kitchen",
+          "timestamp": "2026-12-26T16:01:52.830Z",
+          "note": "Dosa freshly griddled on clean tawa."
+        },
+        {
+          "status": "out_for_delivery",
+          "label": "Out for delivery",
+          "timestamp": "2026-12-26T16:11:52.830Z",
+          "note": "Karthik M. picked up your order."
+        },
+        {
+          "status": "delivered",
+          "label": "Delivered",
+          "timestamp": "2026-12-26T16:19:52.830Z",
+          "note": "Left at doorstep as instructed."
+        }
+      ],
+      "createdAt": "2026-12-26T15:56:52.830Z",
+      "updatedAt": "2026-12-26T16:19:52.830Z"
+    }
+  ]
+}
